@@ -297,7 +297,8 @@ One line per ruling that stands, with the date and the entry it is from; the ent
 - The belt is pinned for a discussion of its own before the sittings (held the same evening: 2026-10-25, The belt's slots have roles); potions get a sitting of their own (2026-10-25, The evening's rulings)
 - A `net.PROTOCOL` bump in a build Primary runs merges on a clean fresh review, said in the PR's Risks; the rest of `github.md` section 8's list still waits for Michael (2026-10-25, Protocol bumps on review)
 - Every tuning lever Michael means to keep turning and every world setting he names has its line in `docs/42-levers.md`, added by the ruling that names it (2026-10-24, The first real melee test)
-- The first priority is a final scope for The Valley, with every dev value real and placeholder sounds in (art may lag); the demo is cut from the finished valley (2026-10-18, The Valley's final scope is the first priority; finished means sounds)
+- The two defence demos, the castle (easy) and the farm (hard), are built next, played with friends and free in the browser; the valley's map, the story, and the rest of the Valley's scope are parked until they are out (2026-12-16, The dual demo first)
+- The first priority is a final scope for The Valley, with every dev value real and placeholder sounds in (art may lag); the demo is cut from the finished valley (2026-10-18, The Valley's final scope is the first priority; finished means sounds); set aside while the demos are built (2026-12-16, The dual demo first)
 - References to real things outside the lore are data, `data/references.json`, shown on one wiki page; the first is the Onion-head Hat, after Cake's Comfort Eagle (2026-10-18, The Onion-head Hat; real-world references on one page; specific names; a lore issue)
 - The hidden issues the valley needs are filed again with new scopes; the originals are read and closed when the bot is back (2026-10-18, The hidden issues the valley needs are filed again)
 - Recipes are learned and earned (from villagers and the regions; skills by default), not all known from the start (2026-10-18, The valley first; food heals a little; teachers are safe; the wizard; the dead strike what they break)
@@ -337,11 +338,21 @@ One line per ruling that stands, with the date and the entry it is from; the ent
 - The artist first; Steam is the audience; the demo is a scenario with its own rules, outside the clock law (2026-10-13, The free web demo forever)
 - The demo is a proof of concept: supplies for a few days; ~~final art only, not built yet~~ (overturned 2026-10-23, The demo is built on dev art now) built now, on dev art, the game's bounded playtest, and given real art only before it goes public; Endless later (2026-10-13, The demo is a proof of concept; 2026-10-23, The demo is built on dev art now; only its release waits for final art)
 - The demo sells the game: the first run reaches the first night; preparation buys time, never escape; a Wishlist button (2026-10-14, The demo sells the game)
-- The dead walk in from off screen; the goal is to kill the player; no co-op; "cosy by day" withdrawn (2026-10-14, The demo re-ruled)
+- The dead walk in from off screen; the goal is to kill the player; ~~no co-op~~ (struck 2026-12-16, The dual demo first: the demos are played with friends); "cosy by day" withdrawn (2026-10-14, The demo re-ruled)
 - The game needs its name before anything public; then an infrastructure day with the repository private (2026-10-14, The demo re-ruled)
 - The private half of the infrastructure day stays a checklist off the repository until the repositories are private (2026-10-16, The sweep)
 
 ## Decisions
+
+### 2026-12-16 — The dual demo first; the map and the story parked (Michael)
+
+Michael, back after a month away, having talked it through with his brother: "decided to stop worrying about the map and story COMPLETELY and build the dual demo. Castle and Farm defense. Release those, with multiplayer, for free in the browser. If it goes nowhere, I can breathe a little and take my time. If it gets any notice at all, it'll be a very good inspiration to spend some time really focusing on it." **Ruled:**
+- **The two defence demos are the next thing built:** the castle (easy) and the farm (hard), in the shape he gave them on 2026-11-20 (#631 holds his words: a clearing in the forest, the dead from all sides, a ramp that never stops, weapons provided and more of them at the castle, a siege for the castle's gates).
+- **The valley's map, the story, and the rest of the Valley's scope are parked,** not dropped: #631's sittings 1 to 7 wait (sitting 1, skills, was opened on 2026-11-20 and its questions stand unanswered there). The priority of 2026-10-18 (a final scope for the Valley first, the demo cut from the finished valley) and the roadmap's order of 2026-10-17 give way to this.
+- **The demos are played with friends:** this strikes "no co-op" (2026-10-14, The demo re-ruled) and `36`'s "single player only".
+- **Free, in the browser,** as ruled 2026-10-13 (The free web demo forever).
+
+*Open, for the demos' sitting, not ruled:* whether the release waits for final art (2026-10-23) and for the name (2026-10-14: "before anything public") or goes out on dev art under the working name; whether skills are in the demos or everything is open; `36` rewritten for two places and for guests.
 
 ### 2026-11-01 — The storey floor blends: art round 14c's grassy cliff top wired (Michael)
 
